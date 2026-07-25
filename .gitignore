@@ -1,0 +1,34 @@
+# Node.js / Next.js
+node_modules/
+.next/
+out/
+.nuxt
+dist
+.cache
+.vercel
+.env.local
+.env.development
+.env.test
+.env.production
+# npm debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+# OS
+.DS_Store
+Thumbs.db
+# Misc
+*.log
+*.tmp
+*.backup
+# Vercel
+.vercel
+output/
+# TypeScript
+*.tsbuildinfo
+# Next.js build output
+.cache/
+# Miscellaneous
+coverage/
+.nyc_output
